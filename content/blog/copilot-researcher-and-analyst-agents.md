@@ -1,15 +1,15 @@
 ---
 slug: copilot-researcher-and-analyst-agents
 title: "Researcher and Analyst in Microsoft 365 Copilot: When They Earn Their Keep"
-meta_title: "Copilot Researcher vs Analyst: The Difference Explained"
-meta_description: "Researcher builds a briefing from the web and your work files. Analyst turns messy spreadsheets into patterns and charts. When to use each, and how to check them."
+meta_title: "Copilot Researcher vs Analyst: Which One Should You Use?"
+meta_description: "Researcher builds a briefing from the web and your work files. Analyst turns data into patterns and charts. When to use each agent, and how to check them."
 excerpt: "Copilot ships two specialist agents for research and data work. A practical guide to what each is for, the questions worth giving them, and how to verify the output."
 category: "AI Productivity"
 image: "https://aivisionconsulting.co.uk/images/blog/copilot-researcher-and-analyst-agents.png"
 image_alt: "A research question branching into cited sources beside a dataset resolving into a clear chart."
 read_time: "9 min read"
 published_at: "2026-08-31"
-updated_at: "2026-09-11"
+updated_at: "2026-11-18"
 primary_cta_label: "Train your team on Copilot agents"
 primary_cta_href: "/corporate-ai-training-uk/"
 secondary_cta_label: "Explore AI training in Newcastle"

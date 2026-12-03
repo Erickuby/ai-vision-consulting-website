@@ -9,7 +9,7 @@ image: "https://aivisionconsulting.co.uk/images/blog/how-to-choose-an-ai-automat
 image_alt: "A checklist of questions to ask before hiring an AI automation consultant."
 read_time: "12 min read"
 published_at: "2026-11-10"
-updated_at: "2026-11-10"
+updated_at: "2026-11-18"
 primary_cta_label: "Explore the AI readiness and workflow audit"
 primary_cta_href: "/services/ai-workflow-audit/"
 secondary_cta_label: "Book a free 20-minute discovery call"
@@ -40,7 +40,7 @@ Recommendations can cover rules-based automation, AI-assisted steps, or a mix of
 
 Implementation is a separate decision. A first engagement can stop at a written recommendation. If you later build or configure a workflow, that work should have its own scope, price, test plan and named owner for exceptions.
 
-If you want a do-it-yourself method for picking a first task, see [What Should a Small Business Automate First?](/blog/what-to-automate-first-small-business). This article is about when and how to hire help.
+If you want a do-it-yourself method for picking a first task, see [What Should a Small Business Automate First?](/blog/what-to-automate-first-small-business). For how this work typically looks for a UK small business, including starting points such as enquiry handling and routine follow-up, see [AI automation for small businesses](/small-business-ai-automation/). This article is about when and how to hire help.
 
 ## Do you need a consultant, training, or a simple process change?
 

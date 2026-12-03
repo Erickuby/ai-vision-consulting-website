@@ -1,15 +1,15 @@
 ---
 slug: ai-training-for-employees
 title: "What Should Practical AI Training for Employees Include?"
-meta_title: "AI Training for Employees: What It Should Include (UK)"
-meta_description: "What good AI training for employees covers: role based tasks, data rules, prompting, fact checking and manager follow up. A practical checklist for UK employers."
+meta_title: "AI Training for Employees: What a Practical Course Includes"
+meta_description: "A UK guide to AI training for employees and staff: role-based practice, data handling, verification, and how to tell a useful course from a tool demo."
 excerpt: "A buyer's guide to AI training that helps employees practise useful tasks while handling data, risk and quality responsibly."
 category: "AI Training"
 image: "https://aivisionconsulting.co.uk/images/blog/ai-training-for-employees.png"
 image_alt: "A practical workplace AI training session with three employees."
 read_time: "8 min read"
 published_at: "2026-07-20"
-updated_at: "2026-09-11"
+updated_at: "2026-11-18"
 primary_cta_label: "Explore corporate AI training"
 primary_cta_href: "/corporate-ai-training-uk/"
 secondary_cta_label: "View training pricing"
@@ -161,7 +161,7 @@ Do not rely on self-reported time savings. Compare similar tasks and include che
 7. Compare a baseline task with a later task.
 8. Update materials as policy changes.
 
-Explore [corporate AI training for UK organisations](/corporate-ai-training-uk/) or review the available [training pricing](/pricing/).
+Explore [corporate AI training for UK organisations](/corporate-ai-training-uk/), [practical AI training in Newcastle](/ai-training-newcastle/), or review the available [training pricing](/pricing/).
 
 ## Risks and limits
 

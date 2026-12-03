@@ -42,9 +42,9 @@
     "imageAlt": "A practical workplace AI training session with three employees.",
     "readTime": "8 min read",
     "publishedAt": "2026-07-20",
-    "updatedAt": "2026-09-11",
-    "metaTitle": "AI Training for Employees: What It Should Include (UK)",
-    "metaDescription": "What good AI training for employees covers: role based tasks, data rules, prompting, fact checking and manager follow up. A practical checklist for UK employers.",
+    "updatedAt": "2026-11-18",
+    "metaTitle": "AI Training for Employees: What a Practical Course Includes",
+    "metaDescription": "A UK guide to AI training for employees and staff: role-based practice, data handling, verification, and how to tell a useful course from a tool demo.",
     "date": "20 Jul 2026"
   },
   "copilot-agent-mode-word-excel-powerpoint": {
@@ -66,9 +66,9 @@
     "imageAlt": "A long task running across mail, files and slides with a meter showing credits consumed.",
     "readTime": "9 min read",
     "publishedAt": "2026-08-31",
-    "updatedAt": "2026-09-11",
-    "metaTitle": "Copilot Cowork Credits: How the Cost Is Worked Out",
-    "metaDescription": "What drives Copilot Cowork credit costs (model use, retrieval, tool calls and runtime), how to check the real credit record, and how to tell if a task is worth it.",
+    "updatedAt": "2026-11-18",
+    "metaTitle": "Copilot Cowork Credits: How to Check What a Task Costs",
+    "metaDescription": "What drives Copilot Cowork credit costs (model use, retrieval, tool calls and runtime), how to check the real record, and whether a task is worth running.",
     "date": "31 Aug 2026"
   },
   "copilot-notebooks-and-memory": {
@@ -102,9 +102,9 @@
     "imageAlt": "A research question branching into cited sources beside a dataset resolving into a clear chart.",
     "readTime": "9 min read",
     "publishedAt": "2026-08-31",
-    "updatedAt": "2026-09-11",
-    "metaTitle": "Copilot Researcher vs Analyst: The Difference Explained",
-    "metaDescription": "Researcher builds a briefing from the web and your work files. Analyst turns messy spreadsheets into patterns and charts. When to use each, and how to check them.",
+    "updatedAt": "2026-11-18",
+    "metaTitle": "Copilot Researcher vs Analyst: Which One Should You Use?",
+    "metaDescription": "Researcher builds a briefing from the web and your work files. Analyst turns data into patterns and charts. When to use each agent, and how to check them.",
     "date": "31 Aug 2026"
   },
   "get-found-in-ai-search-local-business": {
@@ -126,7 +126,7 @@
     "imageAlt": "A checklist of questions to ask before hiring an AI automation consultant.",
     "readTime": "12 min read",
     "publishedAt": "2026-11-10",
-    "updatedAt": "2026-11-10",
+    "updatedAt": "2026-11-18",
     "metaTitle": "How to Choose an AI Automation Consultant in the UK",
     "metaDescription": "A UK guide to choosing an AI automation consultant: questions to ask, what a workflow audit should include, starting prices, and when training is enough.",
     "date": "10 Nov 2026"

@@ -1,15 +1,15 @@
 ---
 slug: copilot-cowork-and-credits
 title: "Copilot Cowork and credits: check the task, cost and controls"
-meta_title: "Copilot Cowork Credits: How the Cost Is Worked Out"
-meta_description: "What drives Copilot Cowork credit costs (model use, retrieval, tool calls and runtime), how to check the real credit record, and how to tell if a task is worth it."
+meta_title: "Copilot Cowork Credits: How to Check What a Task Costs"
+meta_description: "What drives Copilot Cowork credit costs (model use, retrieval, tool calls and runtime), how to check the real record, and whether a task is worth running."
 excerpt: "A practical guide to Cowork access, usage-based charges and human review, with a small pilot checklist and links to focused training."
 category: "AI for Business"
 image: "https://aivisionconsulting.co.uk/images/blog/copilot-cowork-and-credits.png"
 image_alt: "A long task running across mail, files and slides with a meter showing credits consumed."
 read_time: "9 min read"
 published_at: "2026-08-31"
-updated_at: "2026-09-11"
+updated_at: "2026-11-18"
 primary_cta_label: "Explore Cowork practical training"
 primary_cta_href: "/courses/copilot-cowork-agent-mode/"
 secondary_cta_label: "Learn about Copilot running costs"
