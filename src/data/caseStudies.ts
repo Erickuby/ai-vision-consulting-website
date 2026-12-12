@@ -37,6 +37,15 @@ export const programmeWeeks: ProgrammeWeek[] = trainingCategories
   .map(session => ({ number: session.number, title: session.title, href: coursePathFor(session) }));
 
 export const caseStudies: CaseStudy[] = [
+  // Approved by Eric on 12 December 2026, wording from the short's PACKAGE.md. Client not named.
+  {
+    id: 'marketing-team-hands-on-ai-day',
+    title: 'Recent session: hands-on AI training for a marketing team',
+    delivery: 'Completed training day · December 2026 · full day',
+    paragraphs: [
+      'A full laptops-open day covering prompting, a prompt coach agent, reusable skills, and agents that follow those skills from start to finish. Everyone built their own tools, so they can rebuild and adapt them after the day.',
+    ],
+  },
   {
     id: 'fdq-microsoft-365-copilot',
     title: 'Microsoft 365 Copilot training for FDQ Limited',
