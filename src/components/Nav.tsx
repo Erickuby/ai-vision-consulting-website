@@ -16,6 +16,7 @@ const primaryLinks = [
   { label: 'Case studies', href: '/case-studies/' },
   { label: 'Books', href: '/books/' },
   { label: 'Pricing', href: '/pricing/' },
+  { label: 'Quiz', href: '/quiz/' },
 ];
 
 const serviceMenuLinks = [

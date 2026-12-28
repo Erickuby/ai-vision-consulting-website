@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 
 const reviews = [
+  { name: 'Claire Gibbs', text: "Eric was a fantastically patient and knowledgeable trainer who took our team of 15 through a detailed and structured session to ensure we're extracting as much value as possible out of the tools our business pays for." },
   { name: 'Carl Bromilow', text: 'Eric was very knowledgeable, thank you' },
   { name: 'Tolulola Adebiyi', text: 'Had my first session with them and it was good to see they are well equipped to train people in the use of AI' },
   { name: 'Toluwalope Opadeyi', text: 'Lovely session and well explained. Thanks Eric' },

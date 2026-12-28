@@ -17,5 +17,14 @@ export default defineConfig(({ isSsrBuild }) => ({
   },
   build: {
     emptyOutDir: !isSsrBuild,
+    // The static blog pages load the animated background as their own small entry.
+    ...(isSsrBuild ? {} : {
+      rollupOptions: {
+        input: {
+          index: path.resolve(__dirname, "index.html"),
+          "blog-background": path.resolve(__dirname, "src/blog-background.tsx"),
+        },
+      },
+    }),
   },
 }));

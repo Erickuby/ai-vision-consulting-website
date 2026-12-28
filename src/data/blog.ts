@@ -397,6 +397,24 @@ const articleCatalogue: BlogPost[] = [
     metaDescription: "A UK guide to choosing an AI automation consultant: questions to ask, what a workflow audit should include, starting prices, and when training is enough.",
     keywords: ['AI automation consultant UK', 'how to choose an AI consultant', 'AI workflow audit'],
   },
+  {
+    slug: 'hilton-hands-on-ai-training-day',
+    title: "Inside a Hands-On AI Training Day with Hilton's EMEA Marketing and Loyalty Team",
+    excerpt: "A look inside a full laptops-open AI training day with Hilton's EMEA Marketing and Loyalty team, from better prompts to reusable skills and agents.",
+    image: "https://aivisionconsulting.co.uk/images/blog/hilton-hands-on-ai-training-day.png",
+    imageAlt: "Eric Nwankwo leading a hands-on AI training session, with the team working on laptops around the table.",
+    category: 'AI Training',
+    categoryColor: '#C084FC',
+    readTime: "6 min read",
+    date: "15 Dec 2026",
+    publishedAt: "2026-12-15",
+    updatedAt: "2026-12-15",
+    ...author,
+    tags: ['Corporate AI Training', 'Microsoft 365 Copilot', 'Prompting', 'AI Agents'],
+    metaTitle: "Hands-On AI Training Day for Hilton's EMEA Marketing Team",
+    metaDescription: "What a full laptops-open Copilot training day covered for Hilton's EMEA Marketing and Loyalty team: prompts, a prompt coach agent, skills, agents and plans.",
+    keywords: ['corporate AI training', 'Copilot training for marketing teams', 'hands-on AI workshop UK', 'AI training case study'],
+  },
 ];
 
 const currentMetadata: Record<string, Partial<BlogPost>> = generatedMetadata;

@@ -125,6 +125,17 @@ def render_blocks(lines: list[str]) -> str:
             i += 1
             continue
 
+        video = re.fullmatch(r"\{\{youtube:([\w-]{11})\|(.+)\}\}", line.strip())
+        if video:
+            output.append(
+                f'<div class="article-video"><iframe src="https://www.youtube-nocookie.com/embed/{video.group(1)}" '
+                f'title="{html.escape(video.group(2), quote=True)}" loading="lazy" '
+                'allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" '
+                'referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>'
+            )
+            i += 1
+            continue
+
         if line.startswith("|"):
             table_lines: list[str] = []
             while i < len(lines) and lines[i].strip().startswith("|"):
@@ -496,6 +507,8 @@ EXTRA_CSS = '''
       .article-table-wrap th { color: var(--text-100); background: rgba(46,196,199,0.10); font-family: 'Space Grotesk', sans-serif; }
       .article-table-wrap td { color: var(--text-200); line-height: 1.55; }
       .article-section h3 { margin-top: var(--sp-4); }
+      .article-video { position: relative; aspect-ratio: 16 / 9; margin: var(--sp-4) 0; border: 1px solid var(--border-mid); border-radius: var(--radius-lg); overflow: hidden; background: #000; }
+      .article-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
       .article-section code { color: var(--brand-gold-2); background: rgba(244,180,0,0.08); padding: 0.1rem 0.3rem; border-radius: 4px; }
     </style>
 '''

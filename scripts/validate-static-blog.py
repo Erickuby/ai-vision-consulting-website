@@ -43,6 +43,7 @@ EXPECTED_PRIMARY_NAV = [
     ("About", "/about-eric-nwankwo/"),
     ("Case Studies", "/case-studies/"),
     ("Pricing", "/pricing/"),
+    ("Quiz", "/quiz/"),
 ]
 EXPECTED_MOBILE_NAV = [("Home", "/"), *EXPECTED_PRIMARY_NAV]
 EXPECTED_SOCIALS = [
@@ -193,7 +194,7 @@ def main() -> int:
             if not header_cta or header_cta.get_text(" ", strip=True) != "Discuss a Workshop":
                 fail(slug, "desktop workshop CTA must match the homepage destination and label")
 
-        stylesheet = soup.find("link", rel="stylesheet", href="/styles.css?v=related-posts-1")
+        stylesheet = soup.find("link", rel="stylesheet", href="/styles.css?v=full-width-1")
         if not stylesheet:
             fail(slug, "shared stylesheet URL must use the current navigation cache version")
         navigation_script = soup.find("script", src="/main.js?v=related-posts-1")

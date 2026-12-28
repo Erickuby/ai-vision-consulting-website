@@ -1195,7 +1195,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid #a7ded9; outline-offs
   .ai-example h3 { max-width: none; }
 }
 .workshop-evidence { background: #050d1a; color: #f0f4ff; padding: 80px 28px; border-block: 1px solid #263b4b; }
-.workshop-layout { max-width: 1144px; margin: auto; display: grid; grid-template-columns: 1fr 1fr; gap: 88px; }
 .workshop-evidence .eyebrow { color: #a7ded9; }
 .workshop-evidence h2 { font-size: clamp(2rem, 3vw, 2.8rem); letter-spacing: -.035em; line-height: 1.17; font-weight: 500; margin-bottom: 24px; }
 .workshop-evidence p:not(.eyebrow) { font-size: 15px; line-height: 1.85; color: #a5b3c1; }
@@ -1205,6 +1204,16 @@ a:focus-visible, button:focus-visible { outline: 2px solid #a7ded9; outline-offs
 .workshop-notes li > span { color: #70c9c4; font-size: 12px; padding-top: 4px; }
 .workshop-notes h3 { font-size: 17px; font-weight: 600; margin-bottom: 5px; }
 .workshop-notes .workshop-note { font-size: 11px !important; margin-top: 14px; line-height: 1.6 !important; }
+.workshop-inner { max-width: 1144px; margin: auto; }
+.workshop-evidence .workshop-inner > h2 { margin-bottom: 40px; }
+.workshop-clients { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
+.workshop-client { display: flex; flex-direction: column; align-items: flex-start; padding: 28px; border: 1px solid #263b4b; border-radius: 14px; background: #081522; }
+.workshop-client .client-logo { width: 160px; height: 96px; display: flex; align-items: center; justify-content: center; }
+.workshop-client .client-logo img { max-height: 100%; }
+.workshop-client h3 { font-size: 22px; font-weight: 600; line-height: 1.3; margin-bottom: 12px; }
+.workshop-client .workshop-links { display: flex; flex-wrap: wrap; gap: 0 26px; margin-top: auto; }
+.workshop-evidence .workshop-notes { margin-top: 48px; }
+.workshop-evidence .workshop-notes ol { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; }
 .page-hero-layout { display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; }
 .page-hero-layout .page-hero-copy h1 { font-size: clamp(2rem, 3.6vw, 3.5rem); line-height: 1.12; letter-spacing: -.035em; }
 .page-hero-layout .seo-lead { font-size: 16px; line-height: 1.8; }
@@ -1313,7 +1322,9 @@ a:focus-visible, button:focus-visible { outline: 2px solid #a7ded9; outline-offs
   .hero-person { max-width: 420px; width: 100%; margin: auto; }
   .hero-principles { display: grid; grid-template-columns: 1fr 1fr; font-size: 11px; line-height: 1.6; }
   .workshop-evidence, .service-editorial { padding: 54px 22px; }
-  .workshop-layout { grid-template-columns: 1fr; gap: 34px; }
+  .workshop-clients { grid-template-columns: 1fr; gap: 20px; }
+  .workshop-client { padding: 22px; }
+  .workshop-evidence .workshop-notes ol { grid-template-columns: 1fr; gap: 0; }
   .service-row { grid-template-columns: 25px 1fr; gap: 16px; }
   .service-row > div:last-child { grid-column: 2; }
 }
@@ -1344,6 +1355,11 @@ body:has(.selection-bar) { padding-bottom: calc(var(--training-bar-height, 120px
 /* Preserve the client logo colours and proportions against the dark site. */
 .client-logo { display: inline-block; width: 180px; max-width: 100%; padding: 12px 16px; margin-bottom: 1.25rem; border-radius: 10px; background: #fff; }
 .client-logo img { display: block; width: 100%; height: auto; object-fit: contain; }
+.case-video { position: relative; width: 100%; border-radius: 14px; overflow: hidden; background: #000; border: 1px solid rgba(0,212,255,.2); }
+.case-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.case-video-wide { aspect-ratio: 16 / 9; margin: .75rem 0 1.25rem; }
+.case-video-tall { aspect-ratio: 9 / 16; }
+.case-shorts { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: .9rem; margin: .75rem 0 1.25rem; }
 
 /* Artwork inside a content section, currently the book covers on /books/. Capped
    so a tall cover sits beside the copy rather than dominating the page. */
@@ -1359,3 +1375,10 @@ body:has(.selection-bar) { padding-bottom: calc(var(--training-bar-height, 120px
 @media (min-width: 900px) {
   .seo-section-figure img { max-width: 300px; }
 }
+
+/* A client's own words inside a case study or training page. */
+.client-quote { margin: 1.75rem 0; padding: 1.25rem 1.5rem; border-left: 3px solid #70c9c4; background: rgba(112,201,196,.06); border-radius: 0 12px 12px 0; }
+.client-quote .review-stars { margin-bottom: 10px; }
+.client-quote blockquote { margin: 0; font-size: 1.05rem; line-height: 1.75; color: #dce7ee; }
+.client-quote figcaption { margin-top: 14px; font-size: 14px; color: #eef4f8; }
+.client-quote figcaption span { display: block; margin-top: 4px; font-size: 12px; color: #91a4b2; }

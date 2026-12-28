@@ -1,4 +1,4 @@
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readFile, readdir, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -327,6 +327,15 @@ for (const slug of [
   } catch {
     errors.push(`/blog/${slug}: static article missing from clean build`);
   }
+}
+// Asset names are hashed, so the blog pages get their background script tag here.
+const blogScript = (await readdir(path.join(distDir, 'assets'))).find((name) => /^blog-background-.+\.js$/.test(name));
+if (!blogScript) errors.push('blog: animated background script missing from build');
+else for (const name of (await readdir(path.join(distDir, 'blog'))).filter((entry) => entry.endsWith('.html'))) {
+  const file = path.join(distDir, 'blog', name);
+  const html = await readFile(file, 'utf8');
+  if (!html.includes('</body>')) errors.push(`/blog/${name}: no closing body tag`);
+  await writeFile(file, html.replace('</body>', `  <script type="module" src="/assets/${blogScript}"></script>\n  </body>`));
 }
 await rm(path.join(root, 'dist-ssr'), { recursive: true, force: true });
 if (errors.length) {

@@ -7,6 +7,7 @@ import { Contact } from './Contact';
 import { PageHeroArtwork } from './PageHeroArtwork';
 import { ContentReview } from './ContentReview';
 import { CaseStudies } from './CaseStudies';
+import { ClientQuoteBlock } from './ClientQuoteBlock';
 
 const serviceLinks = [
   ['/ai-voice-assistant/', 'AI voice assistants'],
@@ -75,6 +76,7 @@ export function SeoLandingPage({ route }: { route: SiteRoute }) {
       {route.sections.filter(section => !route.course || section.heading !== 'You will leave with').map((section) => (
         <section className="seo-content-section" id={sectionId(section.heading)} key={section.heading}>
           <div className="seo-container seo-article-copy">
+            {section.client && <a className="client-logo" href={section.client.website} target="_blank" rel="noopener noreferrer"><img src={section.client.logo} alt={section.client.logoAlt} width="490" height="289" loading="lazy" /></a>}
             <h2>{section.heading}</h2>
             {section.image && (
               <figure className="seo-section-figure">
@@ -83,6 +85,7 @@ export function SeoLandingPage({ route }: { route: SiteRoute }) {
             )}
             {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             {section.bullets && <ul>{section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>}
+            {section.quote && <ClientQuoteBlock quote={section.quote} />}
             {section.links && <ul>{section.links.map(link => <li key={link.href}><a href={link.href} {...(link.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{link.label}</a></li>)}</ul>}
           </div>
         </section>
