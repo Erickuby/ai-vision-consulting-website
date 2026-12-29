@@ -99,7 +99,8 @@ function structuredData(route) {
       '@type': 'BreadcrumbList',
       itemListElement: [
         { '@type': 'ListItem', position: 1, name: 'Home', item: `${server.SITE_URL}/` },
-        { '@type': 'ListItem', position: 2, name: route.h1, item: canonical },
+        ...(route.parent ? [{ '@type': 'ListItem', position: 2, name: route.parent.label, item: `${server.SITE_URL}${route.parent.path}` }] : []),
+        { '@type': 'ListItem', position: route.parent ? 3 : 2, name: route.h1, item: canonical },
       ],
     });
   }

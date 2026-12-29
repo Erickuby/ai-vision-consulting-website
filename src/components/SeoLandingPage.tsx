@@ -21,10 +21,10 @@ const serviceLinks = [
   ['/services/ai-workflow-audit/', 'AI readiness and workflow audit'],
 ] as const;
 
-export function Breadcrumbs({ current }: { current: string }) {
+export function Breadcrumbs({ current, parent }: { current: string; parent?: { path: string; label: string } }) {
   return (
     <nav aria-label="Breadcrumb" className="seo-breadcrumbs">
-      <a href="/">Home</a><span aria-hidden="true">/</span><span aria-current="page">{current}</span>
+      <a href="/">Home</a><span aria-hidden="true">/</span>{parent && <><a href={parent.path}>{parent.label}</a><span aria-hidden="true">/</span></>}<span aria-current="page">{current}</span>
     </nav>
   );
 }
@@ -45,7 +45,7 @@ export function SeoLandingPage({ route }: { route: SiteRoute }) {
     <main id="main-content" className="seo-page">
       <section className="seo-hero">
         <div className="seo-container">
-          <Breadcrumbs current={route.h1} />
+          <Breadcrumbs current={route.h1} parent={route.parent} />
           <div className="page-hero-layout"><div className="page-hero-copy">
           <span className="badge badge-cyan">{route.eyebrow}</span>
           <h1>{route.h1}</h1>
@@ -53,6 +53,7 @@ export function SeoLandingPage({ route }: { route: SiteRoute }) {
           {route.course && <p>{route.course.corporateOnly ? 'Corporate-only workshop. Scope and price agreed with your organisation.' : `£${route.course.price} for one focused hour. Free discovery call available.`}</p>}
           {(route.kind === 'service' || route.course) && <VatNotice full />}
           <div className="seo-actions">
+            {route.heroLinks ? route.heroLinks.map((link, index) => <a className={index ? 'btn-secondary' : 'btn-primary'} href={link.href} key={link.href}>{link.label}</a>) : <>
             <a
               className="btn-primary"
               href={courseBooking ?? (showContact || bookDirect ? 'https://cal.com/eric-nwankwo/ai-discovery-call' : '/contact/')}
@@ -66,6 +67,7 @@ export function SeoLandingPage({ route }: { route: SiteRoute }) {
             </a>
             {route.path !== '/pricing/' && <a className="btn-secondary" href={route.pricingHref ?? '/pricing/'}>View pricing</a>}
             {bookDirect && <a className="hero-text-link" href="/contact/">Rather write than talk? Send a brief →</a>}
+            </>}
           </div>
           </div><PageHeroArtwork path={route.path} /></div>
         </div>
