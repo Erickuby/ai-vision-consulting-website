@@ -74,7 +74,7 @@ export function SeoLandingPage({ route }: { route: SiteRoute }) {
       {route.course && !route.course.corporateOnly && <section className="seo-content-section"><div className="seo-container"><FreeTrainingComparison condensed /></div></section>}
 
       {route.sections.filter(section => !route.course || section.heading !== 'You will leave with').map((section) => (
-        <section className="seo-content-section" id={sectionId(section.heading)} key={section.heading}>
+        <section className="seo-content-section" id={section.id ?? sectionId(section.heading)} key={section.heading}>
           <div className="seo-container seo-article-copy">
             {section.client && <a className="client-logo" href={section.client.website} target="_blank" rel="noopener noreferrer"><img src={section.client.logo} alt={section.client.logoAlt} width="490" height="289" loading="lazy" /></a>}
             <h2>{section.heading}</h2>
@@ -86,6 +86,7 @@ export function SeoLandingPage({ route }: { route: SiteRoute }) {
             {section.paragraphs.map((paragraph) => <p key={paragraph}>{paragraph}</p>)}
             {section.bullets && <ul>{section.bullets.map((bullet) => <li key={bullet}>{bullet}</li>)}</ul>}
             {section.quote && <ClientQuoteBlock quote={section.quote} />}
+            {section.downloads && <div className="seo-actions">{section.downloads.map((file, index) => <a className={index ? 'btn-secondary' : 'btn-primary'} href={file.href} key={file.href}>{file.label}</a>)}</div>}
             {section.links && <ul>{section.links.map(link => <li key={link.href}><a href={link.href} {...(link.href.startsWith('http') ? { target: '_blank', rel: 'noopener noreferrer' } : {})}>{link.label}</a></li>)}</ul>}
           </div>
         </section>

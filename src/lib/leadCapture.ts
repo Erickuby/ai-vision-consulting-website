@@ -93,5 +93,7 @@ export function trackOutboundEnquiryLink(href: string, label = '') {
     trackConversion('Community Join Click', { placement: label || 'website' });
   } else if (value.includes('fiverr.com/kubblicious')) {
     trackConversion('Fiverr Service Click', { placement: label || 'website' });
+  } else if (value.startsWith('/downloads/')) {
+    trackConversion('Free Download', { file: value.slice('/downloads/'.length), placement: label || 'website' });
   }
 }
